@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+./api/__pycache__
+./api/.pytest_cache
+./api/venv
+./web/node_modules
+./web/.next
+./web/out
+./web/dist
+./web/build
+
+# Node
+node_modules/
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Database
+*.db
+*.sqlite3
+
+# Misc
+*.pid
+.cache/
+
+# Documentation (internal)
+DEPLOYMENT.md
+STATUS.md
+PRODUCTION_CHECKLIST.md

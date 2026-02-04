@@ -1,0 +1,198 @@
+{
+  "items": [
+    {
+      "id": "wayfair-sofa-001",
+      "name": "AllModern Aquarius 85'' Upholstered Sofa",
+      "category": "sofa",
+      "dimensions": { "widthCm": 216.2, "depthCm": 96.0, "heightCm": 83.1 },
+      "styleTags": ["modern", "contemporary", "neutral"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/sofa.glb",
+      "thumbnailUrl": "https://assets.wfcdn.com/im/60294167/resize-h800-w800%5Ecompr-r85/2565/256542677/Aquarius+85%27%27+Upholstered+Sofa.jpg"
+    },
+    {
+      "id": "amazon-chair-001",
+      "name": "Guyou Mid Century Retro Modern Accent Chair",
+      "category": "chair",
+      "dimensions": { "widthCm": 64.0, "depthCm": 82.0, "heightCm": 88.1 },
+      "styleTags": ["mid-century", "modern", "retro"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/chair.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/81h-O41pAsL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "amazon-chair-002",
+      "name": "AILIUHUA Mid Century Modern Lounge Chair",
+      "category": "chair",
+      "dimensions": { "widthCm": 63.5, "depthCm": 78.7, "heightCm": 86.4 },
+      "styleTags": ["mid-century", "modern", "beige"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/lounge-chair.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/71Dfhw72MuL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "wayfair-bookshelf-001",
+      "name": "Latitude Run Attwood 70'' Tall Bookshelf",
+      "category": "bookshelf",
+      "dimensions": { "widthCm": 80.0, "depthCm": 31.8, "heightCm": 180.0 },
+      "styleTags": ["modern", "geometric", "industrial"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/bookshelf.glb",
+      "thumbnailUrl": "https://assets.wfcdn.com/im/45678901/resize-h800-w800%5Ecompr-r85/2345/234567890/Attwood+70%27%27+Bookshelf.jpg"
+    },
+    {
+      "id": "wayfair-bookshelf-002",
+      "name": "Modway Bixby 33'' Modern Bookshelf",
+      "category": "bookshelf",
+      "dimensions": { "widthCm": 83.8, "depthCm": 35.6, "heightCm": 152.4 },
+      "styleTags": ["modern", "minimalist", "walnut"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/modern-shelf.glb",
+      "thumbnailUrl": "https://assets.wfcdn.com/im/01234567/resize-h800-w800%5Ecompr-r85/1234/123456789/Bixby+33%27%27+Bookshelf.jpg"
+    },
+    {
+      "id": "amazon-rug-001",
+      "name": "Nakagishi 5x7 Boho Area Rug",
+      "category": "rug",
+      "dimensions": { "widthCm": 152.4, "depthCm": 213.4, "heightCm": 0.5 },
+      "styleTags": ["boho", "moroccan", "neutral", "modern"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/rug.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/91X2Y3Z4A5L._AC_SL1500_.jpg"
+    },
+    {
+      "id": "amazon-rug-002",
+      "name": "befbee 5x7 Neutral Vintage Area Rug",
+      "category": "rug",
+      "dimensions": { "widthCm": 152.4, "depthCm": 213.4, "heightCm": 0.5 },
+      "styleTags": ["vintage", "neutral", "beige", "floral"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/vintage-rug.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/A1B2C3D4E5F6._AC_SL1500_.jpg"
+    },
+    {
+      "id": "amazon-dining-set-001",
+      "name": "Hilknen 47'' Modern Dining Table Set for 4",
+      "category": "dining-table",
+      "dimensions": { "widthCm": 120.0, "depthCm": 70.0, "heightCm": 76.0 },
+      "styleTags": ["modern", "compact", "wood", "neutral"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/dining-table.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/71X8Y9Z0A1L._AC_SL1500_.jpg"
+    },
+    {
+      "id": "sketchfab-sofa-001",
+      "name": "Contemporary Chesterfield Sofa",
+      "category": "sofa",
+      "dimensions": { "widthCm": 200.0, "depthCm": 85.0, "heightCm": 75.0 },
+      "styleTags": ["contemporary", "leather", "classic"],
+      "modelUrl": "https://sketchfab.com/models/66ba4225efaa4de59d9a9b7086363199/download",
+      "thumbnailUrl": "https://media.sketchfab.com/models/66ba4225efaa4de59d9a9b7086363199/thumbnails/abc123/image.jpg"
+    },
+    {
+      "id": "amazon-chair-003",
+      "name": "CHITA Genuine Leather Swivel Accent Chair",
+      "category": "chair",
+      "dimensions": { "widthCm": 76.2, "depthCm": 81.3, "heightCm": 86.4 },
+      "styleTags": ["mid-century", "leather", "saddle", "swivel"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/leather-chair.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/41EXJxLa02L._AC_SL1500_.jpg"
+    },
+    {
+      "id": "amazon-dining-chairs-001",
+      "name": "LUNLING Swivel Dining Chairs Set of 2",
+      "category": "chair",
+      "dimensions": { "widthCm": 58.4, "depthCm": 60.9, "heightCm": 81.3 },
+      "styleTags": ["mid-century", "modern", "green", "bamboo"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/dining-chair.glb",
+      "thumbnailUrl": "https://m.media-amazon.com/images/I/41Ae8J2iFpL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "wayfair-coffee-table-001",
+      "name": "Madison Park Parker Coffee Table with Storage",
+      "category": "coffee-table",
+      "dimensions": { "widthCm": 122.0, "depthCm": 61.0, "heightCm": 38.1 },
+      "styleTags": ["scandinavian", "modern", "oak", "storage"],
+      "modelUrl": "https://models.readyplayer.me/65f3b2c1e4a2f1d3c8b9a7e2/coffee-table.glb",
+      "thumbnailUrl": "https://assets.wfcdn.com/im/12345678/resize-h800-w800%5Ecompr-r85/3456/345678901/Parker+Coffee+Table.jpg"
+    }
+  ],
+  "productLinks": [
+    {
+      "id": "link-001",
+      "furnitureItemId": "wayfair-sofa-001",
+      "retailer": "Wayfair",
+      "url": "https://www.wayfair.com/furniture/pdp/allmodern-aquarius-82-square-arm-sofa-ndcu1257.html",
+      "price": "$719.55"
+    },
+    {
+      "id": "link-002",
+      "furnitureItemId": "amazon-chair-001",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/Mid-Century-Modern-Upholstered-Bedroom-Hosting/dp/B0821BYNW8",
+      "price": "$105.99"
+    },
+    {
+      "id": "link-003",
+      "furnitureItemId": "amazon-chair-002",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/AILIUHUA-Century-Upholstered-Bedroom-Reception/dp/B0D2XNQB9D",
+      "price": "$99.99"
+    },
+    {
+      "id": "link-004",
+      "furnitureItemId": "wayfair-bookshelf-001",
+      "retailer": "Wayfair",
+      "url": "https://www.wayfair.com/furniture/pdp/latitude-run-attwood-70-tall-bookshelf-5-tier-geometric-bookcase-modern-freestanding-display-shelf-for-living-room-bedroom-w111701786.html",
+      "price": "$219.99"
+    },
+    {
+      "id": "link-005",
+      "furnitureItemId": "wayfair-bookshelf-002",
+      "retailer": "Wayfair",
+      "url": "https://www.wayfair.com/furniture/pdp/modway-bixby-33-bookshelf-w010691143.html",
+      "price": "$179.99"
+    },
+    {
+      "id": "link-006",
+      "furnitureItemId": "amazon-rug-001",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/5x7-Area-Rugs-Living-Room/dp/B0D6FNMN6J",
+      "price": "$49.99"
+    },
+    {
+      "id": "link-007",
+      "furnitureItemId": "amazon-rug-002",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/befbee-Resistant-Neutral-Washable-Non-Slip/dp/B0DNZ3HR1H",
+      "price": "$59.99"
+    },
+    {
+      "id": "link-008",
+      "furnitureItemId": "amazon-dining-set-001",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/Dining-Modern-Chairs-Fabric-Kitchen/dp/B0D5CH42FX",
+      "price": "$229.99"
+    },
+    {
+      "id": "link-009",
+      "furnitureItemId": "sketchfab-sofa-001",
+      "retailer": "Sketchfab",
+      "url": "https://sketchfab.com/3d-models/chesterfield-sofa-66ba4225efaa4de59d9a9b7086363199",
+      "price": "Free 3D Model"
+    },
+    {
+      "id": "link-010",
+      "furnitureItemId": "amazon-chair-003",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B0CTHMH2HK",
+      "price": "$669.99"
+    },
+    {
+      "id": "link-011",
+      "furnitureItemId": "amazon-dining-chairs-001",
+      "retailer": "Amazon",
+      "url": "https://www.amazon.com/dp/B0CL9K4J44",
+      "price": "$278.99"
+    },
+    {
+      "id": "link-012",
+      "furnitureItemId": "wayfair-coffee-table-001",
+      "retailer": "Wayfair",
+      "url": "https://www.wayfair.com/furniture/pdp/madison-park-parker-4-legs-coffee-table-with-storage-w005059045.html",
+      "price": "$289.99"
+    }
+  ]
+}
